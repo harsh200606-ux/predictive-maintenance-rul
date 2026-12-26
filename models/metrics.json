@@ -1,0 +1,190 @@
+{
+  "dummy": {
+    "cv": {
+      "rmse": 41.67269889196743,
+      "mae": 36.96523607500968,
+      "nasa_score": 6355146.688398073,
+      "warning": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      }
+    },
+    "test_uncapped": {
+      "rmse": 43.06703554245684,
+      "mae": 35.9,
+      "nasa_score": 33629.230598368384,
+      "warning": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      }
+    },
+    "test_capped": {
+      "rmse": 41.94179565195834,
+      "mae": 34.83,
+      "nasa_score": 33354.47175535112,
+      "warning": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm_rate": 0.0
+      }
+    }
+  },
+  "ridge": {
+    "cv": {
+      "rmse": 15.38645211353239,
+      "mae": 12.02439531295332,
+      "nasa_score": 79967.76702456924,
+      "warning": {
+        "precision": 0.968442988984817,
+        "recall": 0.7071739130434782,
+        "false_alarm_rate": 0.006612188884037178
+      },
+      "critical": {
+        "precision": 0.8977460142935679,
+        "recall": 0.7776190476190477,
+        "false_alarm_rate": 0.010037234903674924
+      }
+    },
+    "test_uncapped": {
+      "rmse": 16.25731849425482,
+      "mae": 13.205117242712433,
+      "nasa_score": 397.66449384607745,
+      "warning": {
+        "precision": 1.0,
+        "recall": 0.8928571428571429,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.9,
+        "recall": 0.5625,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    },
+    "test_capped": {
+      "rmse": 15.0107892715102,
+      "mae": 12.135117242712433,
+      "nasa_score": 356.25999704580175,
+      "warning": {
+        "precision": 1.0,
+        "recall": 0.8928571428571429,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.9,
+        "recall": 0.5625,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    }
+  },
+  "random_forest": {
+    "cv": {
+      "rmse": 12.882675648224279,
+      "mae": 9.16102621189426,
+      "nasa_score": 62246.67038146393,
+      "warning": {
+        "precision": 0.9389403658826324,
+        "recall": 0.8591304347826086,
+        "false_alarm_rate": 0.016031439086769385
+      },
+      "critical": {
+        "precision": 0.9463157894736842,
+        "recall": 0.8561904761904762,
+        "false_alarm_rate": 0.005504290108466894
+      }
+    },
+    "test_uncapped": {
+      "rmse": 13.48516269065254,
+      "mae": 9.933209273587403,
+      "nasa_score": 246.8293282556613,
+      "warning": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.9166666666666666,
+        "recall": 0.6875,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    },
+    "test_capped": {
+      "rmse": 12.375173047120569,
+      "mae": 8.863209273587405,
+      "nasa_score": 220.73548831637746,
+      "warning": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "critical": {
+        "precision": 0.9166666666666666,
+        "recall": 0.6875,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    }
+  },
+  "xgboost": {
+    "cv": {
+      "rmse": 12.68385331620352,
+      "mae": 8.774825110335986,
+      "nasa_score": 59835.160690345714,
+      "warning": {
+        "precision": 0.923923006416132,
+        "recall": 0.8765217391304347,
+        "false_alarm_rate": 0.020709874617927764
+      },
+      "critical": {
+        "precision": 0.9348717948717948,
+        "recall": 0.8680952380952381,
+        "false_alarm_rate": 0.006853380821326426
+      }
+    },
+    "test_uncapped": {
+      "rmse": 14.475594080487403,
+      "mae": 10.377605204582215,
+      "nasa_score": 293.7840165187586,
+      "warning": {
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "false_alarm_rate": 0.027777777777777776
+      },
+      "critical": {
+        "precision": 0.9285714285714286,
+        "recall": 0.8125,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    },
+    "test_capped": {
+      "rmse": 13.406342046135968,
+      "mae": 9.307605204582215,
+      "nasa_score": 262.2691856264181,
+      "warning": {
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "false_alarm_rate": 0.027777777777777776
+      },
+      "critical": {
+        "precision": 0.9285714285714286,
+        "recall": 0.8125,
+        "false_alarm_rate": 0.011904761904761904
+      }
+    }
+  }
+}
